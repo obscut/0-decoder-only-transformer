@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ass1-1"
+version = "0.1.0"
+description = "Minimal decoder-only Transformer modules implemented with PyTorch."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.13.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
